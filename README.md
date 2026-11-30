@@ -2,20 +2,24 @@
 
 ---
 
+
+
+
 ## Career Focus & Vision
-"I am currently building my skills in process optimization, case analysis, and data modeling as I prepare for a career in **strategy consulting**. I enjoy applying an engineering mindset to solve practical, fast-moving business problems."
+*I am currently building my skills in process optimization, case analysis, and data modeling as I prepare for a career in **strategy consulting**. I enjoy applying an engineering mindset to solve practical, fast-moving business problems.*
 
 ## Multilingual Proficiency
-"An international outlook supported by ongoing language learning."
-- 🇺🇸 **English:** Upper-Intermediate (B2) *Active Professional Development*
-- 🇫🇷 **French:** Elementary (Basic Reading & Comprehension)
-- 🇨🇳 **Chinese:** Beginner (Currently Learning)
+*An international outlook supported by ongoing language learning.*
+- 🇺🇸 **English:** Upper-Intermediate [B2] -*Active Professional Development*
+- 🇫🇷 **French:** Elementary -*Basic Reading & Comprehension*
+- 🇨🇳 **Chinese:** Beginner -*Currently Learning*
 
 ## Technical Skills & Methodologies
 - **Data Analysis & Programming:** MS Excel (VBA/Advanced), SQL, Python, C++
 - **Business Intelligence:** Power BI, Tableau, Google BigQuery
 - **Methodologies & Frameworks:** Lean Manufacturing, Six Sigma, Supply Chain Management, Operations Research
 - **Business & Strategy:** Process Optimization, Root Cause Analysis, Case Analysis, Financial Modeling
+
 
 
 
