@@ -29,7 +29,7 @@
 ---
 
 ## Portfolio Navigation
-Explore my technical documents and professional milestones:
+*Explore my technical documents and professional milestones:*
 
 * **[Certifications & Credentials](https://papilio77.github.io/credentials/):** Language proficiency and technical training certificates.
 * **[Curriculum Vitae (CV)](./cv.pdf):** A detailed overview of my professional journey.
