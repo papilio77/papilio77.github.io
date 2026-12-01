@@ -6,7 +6,7 @@
 
 
 ## Career Focus & Vision
-*I am currently building my skills in process optimization, case analysis, and data modeling as I prepare for a career in **strategy consulting**. I enjoy applying an engineering mindset to solve practical, fast-moving business problems.*
+*I have always been drawn to **how systems work**—even the everyday ones we take for granted. Today, I am building my skills in process optimization, case analysis, and data modeling to turn that **systems-thinking** curiosity into an engineering mindset, preparing for a future in **strategy consulting** where I hope to contribute to thoughtful decisions across complex operations.*
 
 ## Multilingual Proficiency
 *An international outlook supported by ongoing language learning.*
